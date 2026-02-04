@@ -1,0 +1,28 @@
+=== ACCELEROMETER DATA ANALYSIS SUMMARY ===
+
+Total samples: 240873
+Time duration: 1190.13 seconds
+Sampling rate: 202.39 Hz
+
+=== ACCELERATION STATISTICS ===
+                 ax            ay            az     magnitude
+count 240873.000000 240873.000000 240873.000000 240873.000000
+mean      -3.183389     -6.406271      6.520496     10.813385
+std        2.305750      2.690865      3.402703      0.947291
+min      -11.990162    -40.967186     -2.786851      4.970957
+25%       -4.613626     -8.339004      4.113238     10.215288
+50%       -3.646369     -6.854599      7.462727     10.950117
+75%       -2.425326     -5.202600      9.150639     11.352291
+max        4.460398     31.081526     19.630060     41.016248
+
+=== MOVEMENT DETECTION ===
+Total movements detected: 818
+Average time between movements: 1.46 seconds
+Movements per minute: 41.2
+
+=== INTERPRETATION ===
+For eating activity monitoring:
+1. Look for periodic peaks in acceleration magnitude
+2. Typical eating frequency: 0.5-1.5 Hz (30-90 bites/minute)
+3. Gravity should be around 9.8 m/s² when stationary
+4. Y-axis typically shows most variation during eating
